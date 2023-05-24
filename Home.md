@@ -2,8 +2,10 @@
 # Welcome
 ## This is the official documentation for the IK Utilities discord bot. 
 
-***
+Pages:
+(xUEa6qG8sNUH8i)[Titantula Event]
 
+***
 ## The wiki
 I will try my best to keep this wiki up to date with new commands and features as they are added to the bot. There might however be some features that are not documented on here. 
 
