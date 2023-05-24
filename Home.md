@@ -3,7 +3,7 @@
 ## This is the official documentation for the IK Utilities discord bot. 
 
 Pages:
-(xUEa6qG8sNUH8i)[Titantula Event]
+[https://github.com/User5029/IKUtilities-wiki/wiki/%5BEvent%5D-Titantula](Titantula Event)
 
 ***
 ## The wiki
