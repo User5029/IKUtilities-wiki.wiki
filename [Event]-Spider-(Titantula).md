@@ -11,7 +11,7 @@ You can **ONLY** submit one response in either the level 100 bracket **OR** the 
 # Commands
 Syntax: [arguments] 
 ***
-### /titantula submit [id] [ign] [bracket] [server] [percentage] [screenshot]
+### /spider submit [id] [ign] [bracket] [server] [percentage] [screenshot]
 #### Purpose:
 This allows you to submit your response in a uniform way.
 #### Arguments:
@@ -22,7 +22,7 @@ This allows you to submit your response in a uniform way.
 [percentage] --> Percentage on the damage dealt to the titantula (helps quickly look at that).<br />
 [screenshot] --> Any other information we need will most likely be in here.<br />
 ***
-### **Admin Only:** /titantula create [time] [submissions] [summary] [purge]
+### **Admin Only:** /spider create [time] [submissions] [summary] [purge]
 #### Purpose:
 For Myrahk's to start the event.
 #### Arguments:
@@ -31,13 +31,13 @@ For Myrahk's to start the event.
 [summary] --> Quick glance information for Myrahk.<br />
 [purge] --> To remove past submissions from the channel (might not everything).<br />
 ***
-### **Admin Only:** /titantula delete
+### **Admin Only:** /spider delete
 #### Purpose:
 To delete the event if it was wrongfully activated.<br />
 #### Arguments:
 [None] 
 ***
-### **Admin Only:** /titantula event [submissions] [summary]
+### **Admin Only:** /spider event [submissions] [summary]
 #### Purpose:
 To update the submission and/or the summary channel.<br />
 #### Arguments:
