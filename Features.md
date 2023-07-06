@@ -9,7 +9,7 @@
 
 ## Developed
 
-* Ticket system
+None
 
 ## Plans
 
