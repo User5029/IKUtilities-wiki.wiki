@@ -17,7 +17,7 @@ This allows you to submit your response in a uniform way.
 #### Arguments:
 [id] --> This is your account in found in game.<br />
 [ign] --> Your In Game Name.<br />
-[bracket] --> The group of spiders you are fighting either level 100 **or** under.<br />
+[bracket] --> The group of spiders you are fighting either level 100 **or** under. (There will be a selection box)<br />
 [server] --> What server you are in.<br />
 [percentage] --> Percentage on the damage dealt to the titantula (helps quickly look at that).<br />
 [screenshot] --> Any other information we need will most likely be in here.<br />
